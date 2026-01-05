@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DataTables Demo</title>
+
+    <!-- DataTables CSS -->
+    <link rel="stylesheet"
+          href="https://cdn.datatables.net/1.13.8/css/jquery.dataTables.min.css">
+</head>
+<body>
+
+    <h1>My DataTable</h1>
+
+    <table id="myTable" class="display">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Category</th>
+                <th>Price</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Classic Pancakes</td>
+                <td>Breakfast</td>
+                <td>₱120</td>
+            </tr>
+            <tr>
+                <td>Grilled Chicken Salad</td>
+                <td>Lunch</td>
+                <td>₱220</td>
+            </tr>
+            <tr>
+                <td>Garlic Pasta</td>
+                <td>Dinner</td>
+                <td>₱250</td>
+            </tr>
+            <tr>
+                <td>Chocolate Brownies</td>
+                <td>Dessert</td>
+                <td>₱150</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- DataTables JS -->
+    <script src="https://cdn.datatables.net/1.13.8/js/jquery.dataTables.min.js"></script>
+
+    <script>
+        $(document).ready(function () {
+            $('#myTable').DataTable();
+        });
+    </script>
+
+</body>
+</html>
